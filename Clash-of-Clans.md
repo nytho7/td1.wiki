@@ -13,6 +13,8 @@ Le joueur peut aussi rejoindre ce qu'on appelle des **clans**, un groupe de nomb
 
 <img width="924" height="410" alt="image" src="https://github.com/user-attachments/assets/afc8c2af-cdb5-4922-b75f-3b018f8d0890" />
 
+Lors des attaques le joueur choisi un village d'un autre joueur. Attention car l'assaut n'est souvent pas facile car l'adversaire a mis des pièges pour se défendre face à ce genre de chose.
+
 
 
 ## Présentation de la compagnie :
