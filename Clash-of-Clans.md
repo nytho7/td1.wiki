@@ -5,6 +5,15 @@
 
 ## Présentation du jeu : 
 
+**Clash of Clans** ou surnommé **COC** est un jeu vidéo mobile de stratégie sorti le **2 août 2012** par son studio **Supercell** dont le but est de crée un village de plus en plus puissant. Pour augmenter en puissance le joueur doit améliorer ses **bâtiments** mais aussi sa **défense** et ses **unités** d'attaques. Le jeu se base sur un système de destruction de village en utilisant des unités. En récompenses le joueur reçois de l'**or**, de l'**élixir** et des **trophées**. L'**or** permet au joueur d'**améliorer ses bâtiments**, l'**élixir** permet de **crée des unités** et les **trophées** permettent au joueur d'augmenter en rangs, partant de bronze . Il existe aussi un système d'**élixir noir** pour invoqué des **Héros**, personnages encore plus puissant que les unités.
+
+<img width="646" height="484" alt="image" src="https://github.com/user-attachments/assets/3078b711-cca9-4a65-a9c1-2b6d94d5b759" /><br>
+
+Le joueur peut aussi rejoindre ce qu'on appelle des **clans**, un groupe de nombreux joueur réuni sous la même emblème. Ils ont pour but de gagné en trophées pour augmenter leurs rangs et celui de leur clan.
+
+<img width="924" height="410" alt="image" src="https://github.com/user-attachments/assets/afc8c2af-cdb5-4922-b75f-3b018f8d0890" />
+
+
 
 ## Présentation de la compagnie :
 
@@ -14,22 +23,30 @@ Fondé en **2010**, **Supercell** est un studio finlandais de développements de
 
 ### Présentation des différents jeux : 
 
-* **Clash Royale**,un jeu vidéo mobile de stratégie en temps réel multijoueur, sorti le 
+* **Clash Royale**, un jeu vidéo mobile de stratégie en temps réel multijoueur, sorti le **2 mars 2016** sur **IOS** et **Android**
 
-* ***Boom Beach**<br>
+<img width="777" height="316" alt="image" src="https://github.com/user-attachments/assets/3ccbc1c6-2e57-49ed-b20a-252e99d77acf" /><br>
+
+
+* **Boom Beach** est un jeu de stratégie similaire a clash of clans sorti en **mars 2014**.<br>
 
 <img width="526" height="296" alt="image" src="https://github.com/user-attachments/assets/41186532-dd00-4250-80f1-af7d4ca407f8" /><br>
 
 
-* **Brawl stars**<br>
+* **Brawl stars** est un jeu vidéo de stratégie et de tir en arènes en free-to-play, sorti en **décembre 2018**.<br>
 
-<img width="571" height="288" alt="image" src="https://github.com/user-attachments/assets/7c895cb4-4e62-4d1e-bc3f-ac148cd54ec8" /><br>
+<img width="706" height="370" alt="image" src="https://github.com/user-attachments/assets/afe41edf-4263-4943-8700-70fb907bf269" /><br>
 
-Ou encore<br>
 
-* **Hay day**
+* **Hay day** est un jeu vidéo de simulation économique, sorti en **2012** sur **iOS** et en **2013** sur **Android**.
 
-* **Squads Busters **
+<img width="484" height="368" alt="image" src="https://github.com/user-attachments/assets/2e4932e5-b536-46a1-a40f-0069417f71fd" /><br>
+
+
+* **Squads Busters** est un jeu vidéo mobile de combat multijoueur, sorti en **mai 2024** en accès anticipé.
+
+<img width="688" height="331" alt="image" src="https://github.com/user-attachments/assets/5553cfdd-aa2c-4a36-9d90-9a9d33d1a31f" /><br>
+
 
 
 ## Stratégie de jeu : 
