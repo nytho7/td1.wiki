@@ -68,6 +68,7 @@ ensuite il y a les battiments que l'on pourait qualifier de 'utilitaire' tel que
 ![17605504886902806891170805311175](https://github.com/user-attachments/assets/6c823b57-f52f-475c-94e9-c85d7c89cbac)
 
 pour finir il y a les différents batiments d'attaque avec les cabanes, les camps ou les usines de sorts qui sont utiliser pour attaquer et gagner des trophées 
+
 ![1760550792336557215472084356425](https://github.com/user-attachments/assets/b1a95d5a-7f01-49be-8e27-05d8f5a1e06a)
 
 ## Défenses : 
