@@ -10,6 +10,7 @@ Mais également **une tour des horloges** qui permet d'accélérer le temps des 
 <img width="471" height="379" alt="image" src="https://github.com/user-attachments/assets/c4d3b022-5dbb-48b3-9fcf-d6ae1afc8649" /><br>
 
 Des changements apparaissent également au niveau des troupes. Le village de nuit possèdes ces propres troupes avec des personnages semblables au village normal mais avec des capacités différentes.
+
 On a par exemple **le chevaucheur volant** qui cette fois accède à la capacité de voler.
 
 <img width="471" height="379" alt="image" src="https://github.com/user-attachments/assets/4deb1f2f-3dc9-4c0d-9660-fdf8534792c2" /><br>
