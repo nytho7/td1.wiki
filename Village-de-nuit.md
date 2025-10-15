@@ -1,0 +1,2 @@
+Dans COC, le joueur s'occupe donc d'un village principal. Quand celui commence à avancer dans le jeu, notamment en HDV 5, celui-ci peut débloquer un mystérieux bateau. Il emmène au village de nuit : c'est un village similaire au normal mais chaque bâtiment change et troupes change. Le système de combat change également pour laisser place à des duels. 
+Supercell partage un wiki officiel pour tout aide sur ce nouveau village 
