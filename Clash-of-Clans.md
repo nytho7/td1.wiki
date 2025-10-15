@@ -51,7 +51,16 @@ Fondé en **2010**, **Supercell** est un studio finlandais de développements de
 
 
 
-## Stratégie de jeu : 
+## Stratégie de combat : 
+
+Sur **COC** la **stratégie de combat** repose sur **l’analyse du village ennemi** et le **choix judicieux des troupes**. Avant d’attaquer, il faut **repérer les défenses** les plus dangereuses, comme les tours de l’enfer ou les arcs-x, et **planifier un chemin d’attaque efficace**. Le **déploiement progressif des troupes est essentiel** : les **tanks (géants, golems) ouvrent la voie en encaissant les dégâts**, tandis que les **unités de soutien (sorciers, archers) détruisent les bâtiments** derrière eux. **L’utilisation des sorts au bon moment** (soin, rage ou gel) peut complètement changer l’issue d’un combat. Enfin, **adapter sa composition d’armée à chaque base rencontrée est la clé pour obtenir les trois étoiles** et le maximum de ressources.<br>
+
+
+### Pour plus de Tips : 
+
+Pour vous informez sur plus de stratégie possible allez sur [Elchiki](https://www.youtube.com/@elchikicoc), un youtubeur qui explique toute sorte de stratégie pour les combats **COC**
+
+
 
 
 ## Unités : 
