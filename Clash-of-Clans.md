@@ -140,8 +140,11 @@ Le joueur accède à **une deuxième fonctionnalité majeur** : **le village du 
 
 ## Sources :
 https://supercell.com/en/games/clashofclans/
+
 https://clashofclans.fr/
+
 https://fr.wikipedia.org/wiki/Clash_of_Clans
+
 https://www.youtube.com/clashofclans
 
 
