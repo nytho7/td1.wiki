@@ -138,6 +138,11 @@ Le joueur accède donc **à la guerre des clans**. Dans celle-ci 25 joueurs d'un
 
 Le joueur accède à **une deuxième fonctionnalité majeur** : **le village du clan**. C'est un énorme village dont les améliorations dépendent du clan entier. En effet, chaque joueur peut obtenir des médailles à travers le jeu afin **de participer à l'amélioration** d'une défense, des bâtiments ou de sa propre maison dans le village du clan. Il pourra également attaquer **les régions des villages de clan adverses** avec des troupes en armées, beaucoup plus fortes que les normales. 
 
+## Sources :
+([https://supercell.com/en/games/clashofclans/])
+([https://clashofclans.fr/])
+([https://fr.wikipedia.org/wiki/Clash_of_Clans])
+([https://www.youtube.com/clashofclans])
 
 
 
