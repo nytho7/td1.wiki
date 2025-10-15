@@ -58,7 +58,13 @@ Fondé en **2010**, **Supercell** est un studio finlandais de développements de
 
 
 ## Bâtiment : 
+dans le jeux clash of clan, il y a un grands nombre de bâtiments différents,  nous pouvons les separer en plusieur type : 
+tout d'abore il y a les batiment de deffence que nous evoquerons plus tard qui serrvent a enmpeche les enemis de detruire le vilage ,
+dans le meme stile il existe se qu'on appelles des rempards qui empeche les trouppes terestre d'avancer .
 
+ensuite il y a les battiments que l'on pourait qualifier de 'utilitaire' tel que les reserves d'ors ou d'elexires , ils y a aussi les differentes mines ou extracteur ou encores les cabanes d'ouvriers.
+
+pour finir il y a les différents batiments d'attaque avec les cabanes, les camps ou les usines de sorts qui sont utiliser pour attaquer et gagner des trophées 
 
 ## Défenses : 
 
