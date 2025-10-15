@@ -114,6 +114,19 @@ Comme dernier exemple , les arc-x qui sont une deffence qui peut soit visser le 
 
 ## Héros : 
 
+Les différents Hero du jeu sont une des meilleures unités de combat car ils permettent d'attaquer avec des capacités spécifiques à chacun mais aussi de défendre en étant simplement sélectionné dans une bannière dans notre village. Chaque héros a sa spécialité et est utilisé au combat. 
+pour commencer, il y a le roi des barbares qui est le premier héros déblocables dans le jeux et qui a comme capaciter d'invoque des barbares et devenir plus fort en utilisant sa capaciter
+
+<img width="300" height="300" alt="17605587219555023178362210677285" src="https://github.com/user-attachments/assets/2ff80e46-c0fb-47ac-9e9f-985bd3f10188" />
+
+
+Ensuite, il y a la reine des archers qui est un des héros les plus appréciés du jeu car très utiles et très versatiles. Comme ses semblables, elle attaque de loin et inflige de lourds dégâts monocibles, sa capacité la rend encore plus forte, lui permettant sur un court instant de devenir invisible et donc non ciblée par les défenseurs ennemis
+
+<img width="300" height="300" alt="17605587609692683875747524694874" src="https://github.com/user-attachments/assets/5466a092-d0ed-41e0-8489-b1380bed66bb" />
+
+enfin il y as la championes qui elle est un heros speciales car elle sibles directement les defences enemis et est donc une unites tres fortes et extremement destructrice 
+
+<img width="300" height="300" alt="1760558791116763894138030230462" src="https://github.com/user-attachments/assets/9618fe62-3cb7-4b86-8de8-ad9c8c8bae51" />
 
 
 
