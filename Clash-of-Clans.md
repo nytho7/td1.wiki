@@ -97,9 +97,24 @@ pour finir il y a les différents batiments d'attaque avec les cabanes, les camp
 ![1760550792336557215472084356425](https://github.com/user-attachments/assets/b1a95d5a-7f01-49be-8e27-05d8f5a1e06a)
 
 ## Défenses : 
+Une chose indispensable à tous les villages du jeu sont les différents bâtiments défensifs qui sont intégrés au jeu.
+Il en existe beaucoup de sortes conçues pour contrer tous types d'attaques.
+Par exemple, la première défense que le jeu nous donne est le canon, qui est le bâtiment défensif de base. Il attaque les troupes au sol sur une courte portée.
 
+![17605581377635433445537295993386](https://github.com/user-attachments/assets/7096f4f2-da56-4858-a47d-5f76126cb82b)
+
+Ensuite, il y a par exemple la toure de sorcier qui est un batiment qui permet de deffendre le sol et l'air. le batiments infliges des degas de zones a courtes porter se qui est tres pratique pour deffendre les attaque avec de nombreux enemis grouper.
+
+<img width="200" height="200" alt="1760558091399286697803511687698" src="https://github.com/user-attachments/assets/23b3230e-d4a9-4b94-bffc-57299f78b355" />
+
+
+Comme dernier exemple , les arc-x qui sont une deffence qui peut soit visser le sol sur un grande porter en infligant des degas monocible ou alors viser l'air egalement mais sur une plus courets porter se qui est un vrai chois strategique
+
+![17605580400537842267885577158708](https://github.com/user-attachments/assets/bc81655b-9458-4038-9458-6e3811892b02)
 
 ## Héros : 
+
+
 
 
 ## Village de nuit : 
