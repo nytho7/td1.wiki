@@ -9,6 +9,7 @@ Voila **une description** de quelques troupes.
 
 <img width="500" height="432" alt="image" src="https://github.com/user-attachments/assets/9f7b23e1-9b25-437c-99bf-de1e3e194cc1" />
 
-Il y a enfin **les soigneuses**. Ce sont des troupes aériennes (dont attaquables seulement par des défenses aériennes), qui peuvent soigner la troupe qui se trouve devant eux. Souvent utilisé pour soigner des troupes avec beaucoup d'HP comme les Héros. 
+Il y a enfin **les soigneuses**. Ce sont des troupes aériennes (dont attaquables seulement par des défenses aériennes), qui peuvent soigner la troupe qui se trouve devant eux. Souvent utilisé pour soigner des troupes avec beaucoup d'HP comme les Héros.
+ 
 <img width="500" height="432" alt="image" src="https://github.com/user-attachments/assets/97194da6-de2b-4a2f-bfdd-878bf5f311e2" />
 
