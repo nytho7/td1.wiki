@@ -58,13 +58,17 @@ Fondé en **2010**, **Supercell** est un studio finlandais de développements de
 
 
 ## Bâtiment : 
-dans le jeux clash of clan, il y a un grands nombre de bâtiments différents,  nous pouvons les separer en plusieur type : 
-tout d'abore il y a les batiment de deffence que nous evoquerons plus tard qui serrvent a enmpeche les enemis de detruire le vilage ,
-dans le meme stile il existe se qu'on appelles des rempards qui empeche les trouppes terestre d'avancer .
+dans le jeu Clash of Clans, il y a un grand nombre de bâtiments différents,  nous pouvons les séparer en plusieurs types : 
+tout d'abord, il y a les bâtiments de défense que nous évoquerons plus tard, qui servent à empêcher les ennemis de détruire le village
+Dans le même style, il existe ce qu'on appelle des remparts qui empêchent les troupes terrestres d'avancer.
+![17605503575866247736915513432702](https://github.com/user-attachments/assets/0c024108-1fe5-4a0e-a38c-1de9021611f2)
 
 ensuite il y a les battiments que l'on pourait qualifier de 'utilitaire' tel que les reserves d'ors ou d'elexires , ils y a aussi les differentes mines ou extracteur ou encores les cabanes d'ouvriers.
 
+![17605504886902806891170805311175](https://github.com/user-attachments/assets/6c823b57-f52f-475c-94e9-c85d7c89cbac)
+
 pour finir il y a les différents batiments d'attaque avec les cabanes, les camps ou les usines de sorts qui sont utiliser pour attaquer et gagner des trophées 
+![1760550792336557215472084356425](https://github.com/user-attachments/assets/b1a95d5a-7f01-49be-8e27-05d8f5a1e06a)
 
 ## Défenses : 
 
